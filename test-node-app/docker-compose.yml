@@ -1,0 +1,10 @@
+services:
+  test-node-app:
+    container_name: test-node-app
+    build: .
+    networks:
+      - grafana-loki_system-monitoring-network
+
+networks:
+  grafana-loki_system-monitoring-network:
+    external: true
